@@ -1,0 +1,35 @@
+table{
+    color: black;
+    border-radius: 15px;
+     background-color: rgb(60, 33, 68);
+   border-color: rgb(41, 21, 46);
+   font-family: 'Courier New', Courier, monospace;
+   width: 100%;
+   height: 100%;
+}
+th{
+    background-color: white
+
+}
+body {
+  background-image:url(https://i.pinimg.com/1200x/18/16/8b/18168bdfaa04deb7c0dafe05051bc986.jpg); 
+  background-size: contain;             
+  background-position: center;
+   }
+
+header{
+    font-family: 'Courier New', Courier, monospace;
+    }
+h1{
+    background-color: rgb(60, 33, 68);
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+   }
+   h2{
+    font-family: 'Courier New', Courier, monospace;
+    background-color: rgb(60, 33, 68);
+     text-align: center;
+   }
+   td{
+    text-align: center;
+   }
